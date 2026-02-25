@@ -235,3 +235,7 @@ Usa el nombre del servicio o IP del contenedor en lugar de `localhost`.
 ## 👨‍💻 Autor
 
 Proyecto creado para pruebas y desarrollo de microservicios con OAuth2 y JWT.
+
+-------------
+PARA ESTA PRUEBA se habilito el `@EnableResourceServer` para que el auth-server actue tambien como resource server y reiba tokens y los valide!!
+El controllador no tiene nada especial por eso hice 2 endpoint no hay ninguna limitante todo se setea directamnete al details
