@@ -8,6 +8,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import java.security.Principal;
+import java.util.HashMap;
 
 @RestController
 @RequestMapping("/v1/hotel")
@@ -29,6 +30,13 @@ public class HotelController {
 
         Jwt jwt = (Jwt) ((JwtAuthenticationToken)
                 SecurityContextHolder.getContext().getAuthentication()).getToken();
+
+        jwt.getClaims().forEach((key, value) -> System.out.println(key + " : " + value));
+
+        JwtAuthenticationToken auth = (JwtAuthenticationToken) SecurityContextHolder.getContext().getAuthentication();
+        HashMap<String, Object> userInfo = (HashMap<String, Object>) auth.getDetails();
+
+        userInfo.forEach((a,b)-> System.out.println(b));
 
 //        return UserInfo.builder()
 //                .username(jwt.getClaimAsString("username"))

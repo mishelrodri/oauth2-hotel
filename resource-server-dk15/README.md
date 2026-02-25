@@ -34,3 +34,22 @@ Aca se espcifica el endpoint donde esta la info del user, aca se valida y aparte
 ```
 
 Y en efecto se logra lo que queria probar con eso en mente ya podemos proceder a ver otros temas
+
+Generar token bruno
+
+```shell
+curl --request POST \
+  --url http://localhost:9000/oauth/token \
+  --header 'Authorization: Basic YWdyZWVtZW50LXNlcnZpY2U6c2VjcmV0' \
+  --header 'content-type: application/x-www-form-urlencoded' \
+  --data grant_type=password \
+  --data username=admin \
+  --data password=password
+```
+
+Postman probar endpoint del resource server
+
+```shell
+curl --location 'http://127.0.0.1:8081/test' \
+--header 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.......'
+```

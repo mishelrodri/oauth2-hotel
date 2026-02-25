@@ -1,20 +1,22 @@
 spring:
   application:
     name: hotel-service
-#  security:
-#    oauth2:
-#      resourceserver:
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          public-key-location: classpath:public.key
+
 #        jwt:
-#          key-value: |
-#            -----BEGIN PUBLIC KEY-----
-#            MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwtnoBTk/uqSlCRsMDuGo
-#            hIz0Muntcg0m1tcf7MrGV5FgRZ6s/NYQR2JgvkfGsKjJZdy2D01NqDj0u066gI90
-#            zdYzqXNWCDeJF37l5msIEH7wfF3WggXPPpMOcBx8UasC+PzTVo2usBUujVKEgSzB
-#            gYsr1YhbHb6Y7Dhfx5SzCVZxBugaG6NRpiDu0D2V4cSzyABryJYUMeGodvmJcqUg
-#            CZDw/AjkO4nJ/xY8wcLcmQ9L7J5cwP8u/KZiRGjOc3LfeMdVrRbTIp6cd8TOwi2L
-#            Th6hsNUazR7Yz7rXb7FA+S/HCbjkWuJ0erMPkpCopa8QNYiv+Ms87Wm4D5BGf7zL
-#            ZwIDAQAB
-#            -----END PUBLIC KEY-----
+#          key-value: -----BEGIN PUBLIC KEY-----\
+#                    MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2F/toBmZQsw4rA6tDaip\
+#                    CLqr0+GRjWM/ohSLASuh5HZTaanO51y4fxTNHYe907FQUnCFOwLVFivjip0GQPYL\
+#                    ua52XQfqsf7qnjnLT8yg2jLWwFUS5T6oYMLNOlQlSFovBdqxxQwr8n4YB8KH4tge\
+#                    5QjNnnT00gRp46u/7+LnuGnrV8UWTyFvs38d6tvt2lzqEUrTYkphk1xV40RtXEM+\
+#                    uq6VAe8YnXeVOnM63gwEZU5UxUuwFMCTX+MuVll7hM7HpnphptRildP2K2aofatr\
+#                    2Wv5AUQQxqAtE216kfizlosVFg0gyjKLSdcrlSZBFL3+szF15SKEfw8F6T2Cr8x4\
+#                    IwIDAQAB\
+#                    -----END PUBLIC KEY-----
 
 security:
   exposed-ant-matchers:
